@@ -1,0 +1,15 @@
+{
+  "name": "easy-plu-pi-auto",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Wöchentliche Vollautomatisierung für easy-plu.knowledge-hero.com auf Raspberry Pi OS 64-bit",
+  "scripts": {
+    "login": "node login.mjs",
+    "start": "node run-plu.mjs",
+    "start:headed": "node run-plu.mjs --headed"
+  },
+  "dependencies": {
+    "playwright-core": "^1.50.0"
+  }
+}
